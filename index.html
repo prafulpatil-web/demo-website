@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub Pages Video Test</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        overflow: hidden;
+        color: white;
+        text-align: center;
+    }
+
+    /* Background video */
+    video {
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        min-width: 100%;
+        min-height: 100%;
+        object-fit: cover;
+        z-index: -1;
+    }
+
+    /* Overlay content */
+    .content {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: rgba(0,0,0,0.5);
+        padding: 30px;
+        border-radius: 12px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Video -->
+<video autoplay muted loop playsinline>
+    <source src="video.mp4" type="video/mp4">
+    Your browser does not support video.
+</video>
+
+<!-- Content -->
+<div class="content">
+    <h1>✅ Website is LIVE</h1>
+    <p>If you can see this AND video is playing, GitHub hosting works!</p>
+</div>
+
+</body>
+</html>
